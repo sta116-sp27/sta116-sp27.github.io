@@ -1,6 +1,6 @@
 ---
-title: STA 221 Syllabus
-subtitle: Fall 2026
+title: STA 116 Syllabus
+subtitle: Spring 2027
 format:
   html: default
   pdf: default
@@ -12,29 +12,19 @@ format:
 
 See Canvas for class meeting times and locations.
 
-### Teaching team
+### Teaching team \[UPDATE\]
 
 | Name                | Role          |
 |---------------------|---------------|
 | Prof. Maria Tackett | Instructor    |
-| Ishrit Gupta        | Lab 01 helper |
-| Arnav Meduri        | Lab 02 helper |
-| Shane Rybacki       | Lab 01 leader |
-| Franklin Zhou       | Lab 02 leader |
+| TA 1                | Lab 01 helper |
+| TA 2                | Lab 02 helper |
 
 **Office hours times and locations on Canvas.**
 
-## Course description
+## Course description \[UPDATE\]
 
-In STA 221, students will learn how linear and logistic regression models are used to explore multivariable relationships, apply these methods to answer relevant and engaging questions using a data-driven approach, and learn the mathematical underpinnings of the models. Students will develop computing skills to implement a reproducible data analysis workflow and gain experience communicating statistical results. Throughout the semester, students will work on a team project where they will develop a research question, answer it using methods learned in the course, and share results through a presentation and written or visual format.
-
-Topics include applications of linear and logistic regression, analysis of variance, model diagnostics, and model selection. Regression parameter estimation via maximum likelihood least squares will also be discussed. Students will gain experience using the computing tools R and GitHub to analyze real-world data from a variety of fields.
-
-### Prerequisites
-
-Either any STA 100-level course or STA 230, 231, or 240L and MATH 216, 218, or 221. The recommended co-requisite is STA 230, 231, or 240L. Interested students with different backgrounds should seek instructor consent.
-
-## Course learning objectives
+## Course learning objectives \[UPDATE\]
 
 By the end of the semester, you will be able to...
 
@@ -45,11 +35,19 @@ By the end of the semester, you will be able to...
 - effectively communicate statistical results to a general audience.
 - evaluate the ethical considerations and implications of analysis decisions.
 
-## Course materials
+## Course materials \[UPDATE\]
 
-**Textbook:** [Introduction to Regression Analysis: A Data Science Approach](https://intro-regression.github.io), Tackett, 2026. **It is freely available online.** Readings from this text and other sources will be posted under the `prepare` column on the course schedule.
+### Textbooks
 
-**Computing:** You will need a laptop or tablet with a keyboard for lecture and labs. We will use the statistical software R. Students will be able to access R through Docker containers provided by Duke Office of Information Technology. See the [computing page](#0) for more information.
+- `[ims]` [Introduction to Modern Statistics (2e)](https://openintrostat.github.io/ims/), Çetinkaya-Rundel, Hardin. OpenIntro Inc., 2024.
+
+- `[r4ds]` [R for Data Science (2e)](https://r4ds.hadley.nz/), Wickham, Çetinkaya-Rundel, Grolemund. O’Reilly, 2023.
+
+T**he textbooks are freely available online.** Hard copies are also available for purchase. Readings from the textbooks and other sources will be posted under the `prepare` column on the course schedule.
+
+### Computing \[UPDATE\]
+
+You will need a laptop or tablet with a keyboard for lecture and labs. We will use the statistical software R. Students will be able to access R through Docker containers provided by Duke Office of Information Technology. See the [computing page](#0) for more information.
 
 ## Course community
 
@@ -62,7 +60,7 @@ Furthermore, I would like to create a learning environment for my students that 
 - If you feel like your performance in the class is being impacted by your experiences outside of class, please don't hesitate to come and talk with me. If you prefer to speak with someone outside of the course, your academic dean is an excellent resource.
 - I (like many people) am still in the process of learning about diverse perspectives and identities. If something was said in class (by anyone) that made you feel uncomfortable, please let me or a member of the teaching team know.
 
-### Personal pronouns
+### Personal pronouns \[UPDATE\]
 
 Using pronouns can help foster a respectful campus environment where all community members can thrive. Sharing pronouns is always optional for members of the Duke community. If you would like to share yours, you can update them in DukeHub. You can learn more at the [DukeHub & Zoom Tutorials](https://students.duke.edu/belonging/icr/csgd/pronouns/dukehub-zoom/).
 
@@ -72,19 +70,19 @@ If there is any portion of the course that is not accessible to you due to chall
 
 The [Student Disability Access Office (SDAO)](https://access.duke.edu/students) is available to ensure that students are able to engage with their courses and related assignments. Students should be in touch with the Student Disability Access Office to [request or update accommodations](https://access.duke.edu/requests) under these circumstances.
 
-### Communication
+### Communication \[UPDATE Ed Discussion?\]
 
-All lecture notes, assignment instructions, an up-to-date schedule, and other course materials may be found on the course website, [sta221-fa26.github.io](https://sta221-fa26.github.io).
+All lecture notes, assignment instructions, an up-to-date schedule, and other course materials may be found on the course website, <https://sta116-sp27.github.io>.
 
 Links to Zoom meetings may be found in Canvas. Periodic announcements will be sent via email and will also be available through Ed Discussion and Canvas Announcements. Please check your email regularly to ensure you have the latest announcements for the course.
 
 ### Email
 
-If you have questions about assignment extensions, accommodations, or any other matter not appropriate for the class discussion forum, please email me directly at [maria.tackett\@duke.edu](mailto:maria.tackett@duke.edu). **When you email me, please include "STA 221" in the subject line.** Barring extenuating circumstances, I will respond to STA 221 emails within 48 hours Monday - Friday. Response time may be slower for emails sent Friday afternoon - Sunday.
+If you have questions about assignment extensions, accommodations, or any other matter not appropriate for the class discussion forum, please email me directly at [maria.tackett\@duke.edu](mailto:maria.tackett@duke.edu). **When you email me, please include "STA 116" in the subject line.** Barring extenuating circumstances, I will respond to STA 116 emails within 48 hours Monday - Friday. Response time may be slower for emails sent Friday afternoon - Sunday.
 
-## Five tips for success
+## Five tips for success \[UPDATE Ed Discussion?\]
 
-The TAs and I will provide materials, answer questions, and provide guidance to help you learn the material in this course. Below are five things you can do to be successful in STA 221:
+The TAs and I will provide materials, answer questions, and provide guidance to help you learn the material in this course. Below are five things you can do to be successful in STA 116:
 
 1.  Complete all `prepare` readings and tasks before class.
 
@@ -94,9 +92,9 @@ The TAs and I will provide materials, answer questions, and provide guidance to 
 
 4.  Complete all homework and labs, and ask yourself “why” questions as you go through the steps to complete each exercise.
 
-5.  Stay current with the course material, as each new concept builds on previous ones.
+5.  Stay current with the course material, because each new concept builds on previous ones.
 
-## Getting help in the course
+## Getting help in the course \[UPDATE Ed Discussion?\]
 
 - If you have a question during lecture or lab, feel free to ask it! There are likely other students with the same question, so by asking you will create a learning opportunity for everyone.
 - The teaching team is here to help you be successful in the course. You are encouraged to attend *office hours*[^1] to ask questions about the course content and assignments. Many questions are most effectively answered as you discuss them with others, so office hours are a valuable resource. You are encouraged to use them!
@@ -114,47 +112,45 @@ Lectures and labs are designed to be interactive, so you gain experience applyin
 
 You are expected to bring a laptop, tablet, or any device with internet and a keyboard to each class so that you can participate in the in-class exercises. Please make sure your device is fully charged before you come to class, because the number of outlets in the classroom will not be sufficient to accommodate everyone.
 
-### Teams
+We will discuss new articles, academic manuscripts, videos, and other readings throughout the semester, so you are expected to complete the `prepare` assignment before each lecture.
 
-You will be assigned to a team towards the beginning of the semester. You are encouraged to sit with your teammates in lecture and you will also work with them in many of the lab sessions. All team members are expected to contribute equally to the completion of the group activities, labs and the final project. You will be asked to complete teamwork evaluations and self-reflections throughout the semester. Failure to adequately contribute to an assignment can result in a penalty to your grade relative to the team's overall grade.
+### Teamwork
 
-You are expected to make use of the provided project GitHub repository as the central collaborative platform. Commits to this repository will be used as one of several metrics of each team member's relative contribution for the project.
+There will be periodic teamwork during lectures and labs. Teams will typically be randomly assigned. Part of the grade on teamwork assignments will be based on each team member's contribution.
 
 ## Activities & Assessment
 
 You will be assessed based on the following components: labs, homework, exams, and a final project.
 
-### Labs
+### Labs \[UPDATE - ADD SOMETHING ABOUT GITHUB?\]
 
-In labs, you will apply the concepts discussed in lecture to a variety of data analysis scenarios, with a focus on the computation and communication. Most lab assignments will be completed in teams, and all team members are expected to contribute equally to the completion of each assignment. Lab assignments will be completed using Quarto, correspond to an appropriate GitHub repository, and submitted for grading in Gradescope. Each team member will submit the lab individually.
+In labs, you will apply the concepts discussed in lecture to a variety of data analysis scenarios, with a focus on the computation and communication. There will be individual and team labs throughout the semester. Lab assignments will be completed using Quarto and submitted for grading in Gradescope.
 
-*Labs must be turned in by the end of the lab session. No late work is accepted and there are no make up assignments. Labs will be graded based on completion and accuracy. The lowest two lab grades will be dropped at the end of the semester.*
+*Labs must be turned in by the end of the lab session. No late work is accepted and there are no make up assignments for excused or unexcused absences. Labs will be graded based on completion and accuracy. The lowest two lab grades will be dropped at the end of the semester.*
 
-### Homework
+### Homework \[UPDATE - ADD SOMETHING ABOUT GITHUB?\]
 
-In homework, you will apply what you've learned during lecture and lab to complete data analysis exercises and explain the underlying mathematics. You may discuss homework assignments with other students; however, homework should be completed and submitted individually. Similar to lab assignments, homework must be typed up using Quarto and GitHub and submitted as a PDF in Gradescope.
-
-One homework assignment will be dedicated to a ***statistics experience***. The statistics experience is an opportunity to engage with statistics and data science outside of the classroom through podcasts, books, seminars, data analysis competitions, and other activities. As you complete these experiences, the goal is to consider how the material you're learning in the course connects with society more broadly.
+In homework, you will apply what you've learned during lecture and lab to complete data analysis exercises. You may discuss homework assignments with other students; however, homework should be completed and submitted individually. Similar to lab assignments, homework must be typed up using Quarto and submitted as a PDF in Gradescope. One homework assignment will be a reflection on the experiential activity.
 
 *Homework will be graded based on the accuracy of selected questions and computing workflow. The lowest homework grade will be dropped at the end of the semester.*
 
 ### Exams
 
-There will be two midterm exams and one final exam in this course. Each exam will be in-class and closed-note. Through these exams you have the opportunity to demonstrate what you've learned in the course thus far. The exams will focus on both conceptual understanding of the applied and mathematical content. The final exam will be a cumulative closed-note in-class exam during the final exam period set by the university. The content on each exam will be based on the content in reading assignments, lectures, labs, and homework.
+There will be two midterm exams and an optional final exam in the course. Each exam will be a closed book in-class exam with no technology (e.g., no calculators, computers, etc.). For each exam, you may bring one page (front and back) of handwritten notes prepared by you. The content on each exam will be based on the content in reading assignments, lectures, labs, and homework.
 
-There are no make-up exams. If you miss Exam 01 or Exam 02 due to a reason documented by a Dean's Excuse, the final exam score will replace the missed exam score. If you miss the final exam due to a reason documented by a Dean's Excuse, you will receive an "Incomplete" in the course and take the final exam at a later date.
+The highest two exam grades will be counted towards the final course average. Therefore, you do not have to take the final exam if you are happy with your midterm grades.
 
-*For students who take all three exams, the final exam score will replace the lower of the two mid-term scores, if the final exam score is higher than the Exam 01 and/or Exam 02 score.*
+There are no make-up exams. If you miss one of the midterm exams for an excused or unexcused absence, the final exam score will replace the missed exam score. If you are unable to take the final exam, the grades on the two midterm exams will be computed in the final course average.
 
 ### Project
 
-The purpose of the final project is to apply what you've learned to analyze a data-driven research question of your choice. The project will be completed with your lab teams, and each team will present their work through a write up and presentation. More information about the project will be provided during the semester. You can learn more on the [Project](project.qmd) page.
+The purpose of the final project is to apply what you've learned to analyze a data-driven research question of your choice. More information about the project will be provided on the [Project](project.qmd) page during the semester.
 
 ### Participation
 
-Attending lecture and being actively engaged are important to help you be successful in the course. Attendance and participation will be tracked by turning in some deliverable during lecture (e.g., responding to an online poll question, minute paper, etc.). **There are 26 lectures this semester (this does not include exam days).** You must participate in at least 18 lectures to get full credit on the participation component of the final course grade. Otherwise, the participation component of the final course grade is calculated as the percentage of lectures you attended and submitted the deliverable.
+Attending lecture and being actively engaged are important to help you be successful in the course. Attendance and participation will be tracked by turning in some deliverable during lecture (e.g., responding to an online poll question, minute paper, etc.). **You may miss up to 6 lectures** to get full credit on the participation component of the final course grade. Otherwise, the participation component of the final course grade is computed as the percentage of lectures (not including exam days) you attended and submitted the deliverable.
 
-*There are no make ups for the participation activities.*
+*There are no make ups for the participation activities for excused or unexcused absences.*
 
 ## Grading
 
@@ -162,15 +158,13 @@ The final course grade will be calculated as follows:
 
 <center>
 
-| Category      | Percentage |
-|---------------|------------|
-| Participation | 5%         |
-| Homework      | 10%        |
-| Labs          | 10%        |
-| Final project | 15%        |
-| Exam 01       | 20%        |
-| Exam 02       | 20%        |
-| Final Exam    | 20%        |
+| Category         | Percentage |
+|------------------|------------|
+| Participation    | 5%         |
+| Homework         | 10%        |
+| Labs             | 10%        |
+| Final project    | 15%        |
+| Exams (30% each) | 60%        |
 
 </center>
 
@@ -196,7 +190,7 @@ The final letter grade will be determined based on the following thresholds:
 | F            | \< 60              |
 
 ::: callout-important
-This course is graded only and cannot be taken for S/U.
+This course is graded only and cannot be taken for S/U. <!--# is this true?-->
 :::
 
 </center>
@@ -231,8 +225,6 @@ The university has high expectations for students' scholarship and conduct. In 
 
 - **Reusing code**: Unless explicitly stated otherwise, you may make use of online resources (e.g. StackOverflow) for coding examples on assignments. If you directly use code from an outside source (or use it as inspiration), you must explicitly cite where you obtained the code. Any recycled code that is discovered and is not explicitly cited will be treated as plagiarism.
 
-- 
-
 - **Use of generative artificial intelligence (AI)**: You should treat AI tools, such as ChatGPT, the same as other online resources. There are two guiding principles that govern how you can use AI in this course[^2]:(1) *Cognitive dimension:* Working with AI should not reduce your ability to think clearly. We will practice using AI to facilitate—rather than hinder—learning. (2) *Ethical dimension***:** Students using AI should be transparent about their use and make sure it aligns with academic integrity.
 
   - **✅ AI tools for code:** You may use AI for coding examples on assignments; if you do so, you must explicitly cite where you obtained the code. Any recycled code that is discovered and is not explicitly cited will be treated as plagiarism. You may use [these guidelines](https://guides.library.duke.edu/citing/AI) for citing AI-generated content. The citation should include the name and version of the model you're using.
@@ -262,8 +254,6 @@ The due dates for assignments are there to help you keep up with the course mate
 
 - Homework may be submitted up to 2 days late. There will be a 5% deduction for each 24-hour period the assignment is late.
 
-- The late work policy for exams will be provided with the exam instructions.
-
 - The late work policy for the project will be provided with the project instructions.
 
 ### One-time late waiver
@@ -280,13 +270,13 @@ Regrade requests must be submitted on Gradescope within a week of when an assign
 
 ### Attendance policy
 
-Every student is expected to attend and participate in lecture and labs. There may be times, however, when you cannot attend class. Lecture recordings are available upon request for students who have an excused absence. See the [Lecture recording request] policy for more detail. If you miss a lecture, make sure to review the material and complete the application exercise, if applicable, before the next lecture. There are no make ups for the participation points if you miss a lecture.
+Every student is expected to attend and participate in lecture and labs. There may be times, however, when you cannot attend class. Lecture recordings are available upon request for students who have an excused absence. See the [Lecture recording request \[UPDATE\]] policy for more detail. If you miss a lecture, make sure to review the material and complete the application exercise, if applicable, before the next lecture. There are no make ups for the participation points if you miss a lecture.
 
-Labs are collaborative, so you must attend lab to receive full credit for the lab assignment. There are no make ups for missing lab. The lowest two lab grades will be dropped at the end of the semester, in part, to accommodate missed labs.
+You must attend lab to receive full credit for the lab assignment. There are no make ups for missing lab. The lowest two lab grades will be dropped at the end of the semester, in part, to accommodate missed labs.
 
 More details on Trinity attendance policies are available [here](https://trinity.duke.edu/undergraduate/academic-policies/class-attendance-and-missed-work).
 
-### Lecture recording request
+### Lecture recording request \[UPDATE\]
 
 Lectures will be recorded on Panopto and will be made available to students with an excused absence upon request. Videos shared with such students will be available for a week after the lecture date. To request a particular lecture's video, please fill out the form at the link below. Please submit the form within 24 hours of missing lecture to ensure you have sufficient time to watch the recording. Please also make sure that any official documentation, such as incapacitation forms, Dean's excuses, NOVAPs, and quarantine/removal from class notices from student health are also uploaded to the form.
 
@@ -316,16 +306,15 @@ The [Academic Resource Center](https://arc.duke.edu/) (the ARC) offers services 
 
 You can contact the Academic Resource Center by phone at (919) 684-5917, by email at [theARC\@duke.edu,](mailto:theARC@duke.edu) or by visiting [arc.duke.edu](http://arc.duke.edu/){.uri}.
 
-## Important dates
+## Important dates 
 
-- **August 24**: Classes begin
-- **September 4**: Drop/add ends
-- **September 7**: Labor Day
-- **October 12 - 13**: Fall Break
-- **November 6**: Last day to withdraw with "W"
-- **November 25 - 27**: Thanksgiving
-- **December 4**: Classes end
-- **December 5 - 8**: Reading period
-- **December 9 - 14**: Final exam period
+- **January 6**: Classes begin
+- **January 18:** Martin Luther King Jr. Holiday
+- **January 20**: Drop/add ends
+- **March 8 - 12**: Spring Break
+- **March 24**: Last day to withdraw with "W"
+- **April 21**: Last Day of Classes (LDOC)
+- **April 22 - 25:** Reading period
+- **April 26 - May 1**: Final exam period
 
 [Click here](https://registrar.duke.edu/2026-2027-academic-calendar/) for the full Duke academic calendar.

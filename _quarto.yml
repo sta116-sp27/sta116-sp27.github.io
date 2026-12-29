@@ -4,8 +4,8 @@ project:
 
 website:
   page-navigation: true
-  title: "STA 221 - Fall 2026"
-  description: "Homepage for STA 221 - Regression Analysis: Theory and Applications at Duke University, Fall 2026"
+  title: "STA 116 - Spring 2027"
+  description: "Homepage for STA 116: Studying Incarceration with Data at Duke University, Spring 2027"
   site-url: https://sta116-sp27.github.io
 
   repo-url: https://github.com/sta116-sp27/sta116-sp27.github.io
@@ -14,7 +14,7 @@ website:
   page-footer:
     background: "#005587"
     left: |
-      &copy; Copyright 2026, Maria Tackett
+      &copy; Copyright 2027, Maria Tackett
     right: |
       This site is built with [Quarto](https://quarto.org/)
 
@@ -24,10 +24,10 @@ website:
     align: center
     tools: 
       - icon: github
-        href: https://github.com/sta221-fa26
+        href: https://github.com/sta116-sp27
         text: "GitHub organization"
       - icon: code-square
-        href: https://cmgr.oit.duke.edu/containers
+        href: https://cmgr.oit.duke.edu/containers 
         text: "RStudio Containers"
       - icon: chat-dots-fill
         menu: 
@@ -67,60 +67,16 @@ website:
         contents:
         - href: hw/hw-01.qmd
           text: HW 01
-        - href: hw/hw-02.qmd
-          text: HW 02
-        - href: hw/hw-03.qmd
-          text: HW 03
-        - href: hw/hw-04.qmd
-          text: HW 04
-        - href: hw/hw-05.qmd
-          text: HW 05
-        - href: hw/hw-06.qmd
-          text: HW 06
-        - href: hw/hw-stats-experience.qmd
-          text: "HW: Statistics experience"
       - section: Labs
         contents: 
         - href: labs/lab-00.qmd
           text: Lab 00
-        - href: labs/lab-01.qmd
-          text: Lab 01
-        - href: labs/lab-02.qmd
-          text: Lab 02
-        - href: labs/lab-03.qmd
-          text: Lab 03
-        - href: labs/lab-04.qmd
-          text: Lab 04
-        - href: labs/lab-05.qmd
-          text: Lab 05
-        - href: labs/lab-06.qmd
-          text: Lab 06
-        - href: labs/lab-07.qmd
-          text: Lab 07
-      - section: Project
-        contents:
         - href: project.qmd
-          text: Instructions
-        - href: project-tips.qmd
-          text: Tips + resources
+          text: Project
       - href: links.qmd
         text: Useful links
-     # - href: https://forms.cloud.microsoft/r/ksZvHWmz0f
-     #   text: Lecture recording request
-      - href: exam-01-practice.qmd
-        text: Exam 01 Practice
-      - href: exam-02-practice.qmd
-        text: Exam 02 Practice
-      - href: exam-logistic-practice.qmd
-        text: Logistic Regression Practice
-      - href: https://duke.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=363a0255-5193-41c3-a809-b4a601301869
-        text: Lecture recordings
-      - href: math-rules.qmd
-        text: Math rules
-        
-
-format:
-  html:
+  
+html:
     theme:
       light: [cosmo, theme.scss]
     mainfont: "Open Sans"

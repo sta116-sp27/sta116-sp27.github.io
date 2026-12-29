@@ -1,18 +1,12 @@
 ---
-title: "STA 221 - Regression Analysis: Theory and Applications"
-subtitle: "Fall 2026 - Dr. Maria Tackett"
+title: "STA 116: Studying Incarceration with Data"
+subtitle: "Spring 2027 - Dr. Maria Tackett"
 navbar: false
 ---
 
 # Overview
 
-In STA 221, students will learn how linear and logistic regression models are used to explore multivariable relationships, apply these methods to answer relevant and engaging questions using a data-driven approach, and learn the mathematical underpinnings of the models. Students will develop computing skills to implement a reproducible data analysis workflow and gain experience communicating statistical results. Throughout the semester, students will work on a team project where they will develop a research question, answer it using methods learned in the course, and share results through a presentation and written or visual format.
-
-Topics include applications of linear and logistic regression, analysis of variance, model diagnostics, and model selection. Regression parameter estimation via maximum likelihood least squares will also be discussed. Students will gain experience using the computing tools R and GitHub to analyze real-world data from a variety of fields.
-
-## Pre-requisites
-
-Either any STA 100-level course or STA 230, 231, or 240L and MATH 216, 218, or 221. The recommended co-requisite is STA 230, 231, or 240L. Interested students with different backgrounds should seek instructor consent.
+\[UPDATE\]
 
 # Class meetings
 
@@ -26,15 +20,13 @@ Either any STA 100-level course or STA 230, 231, or 240L and MATH 216, 218, or 2
 
 **Office hours time and location on Canvas.**
 
-## Teaching assistants
+## Teaching assistants \[UPDATE\]
 
-|               |               |
-|---------------|---------------|
-| **Name**      | **Role**      |
-| Ishrit Gupta  | Lab 01 helper |
-| Arnav Meduri  | Lab 02 helper |
-| Shane Rybacki | Lab 01 leader |
-| Franklin Zhou | Lab 02 leader |
+|          |               |
+|----------|---------------|
+| **Name** | **Role**      |
+| TA 1     | Lab 01 helper |
+| TA 2     | Lab 02 helper |
 
 **Office hours times and locations on Canvas.**
 

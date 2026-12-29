@@ -20,7 +20,7 @@ Outside of class and office hours, any general questions about course content or
 
 ## Email
 
-If you have questions about personal matters that are not appropriate for the class discussion forum (e.g. illness, accommodations, etc.), you may me at [maria.tackett\@duke.edu](mailto:maria.tackett@duke.edu). **When you email me, please include "STA 221" in the subject line.** Barring extenuating circumstances, I will respond to STA 221 emails within 48 hours Monday - Friday. Response time may be slower for emails sent Friday afternoon - Sunday.
+If you have questions about personal matters that are not appropriate for the class discussion forum (e.g. illness, accommodations, etc.), you may me at [maria.tackett\@duke.edu](mailto:maria.tackett@duke.edu). **When you email me, please include "STA 116" in the subject line.** Barring extenuating circumstances, I will respond to STA 116 emails within 48 hours Monday - Friday. Response time may be slower for emails sent Friday afternoon - Sunday.
 
 ## Academic support
 
@@ -42,15 +42,11 @@ You can contact the Academic Resource Center by phone at (919) 684-5917, by emai
 
 - [Duke Student Health](https://students.duke.edu/wellness/studenthealth/) offers a wide range of healthcare services for all Duke students, many of which are covered by the student health fee. To make an appointment call (919) 681-9355. Hours: Monday - Friday, 8am - 4:30pm, Thursday 9am - 4:30pm. Closed from 12-12:30 each day.
 
-## Technology accommodations
-
-Highly aided students who have limited access to computers may request loaner laptops through the [DukeLIFE Technology Assistance Program](https://dukelife.duke.edu/technology-assistance-program/). Please note that supplies are limited.
-
-Note that we will be using Duke's computational resources in this course. These resources are freely available to you. As long as your computer can connect to the internet and open a browser window, you can perform the necessary computing for this course. All software we use is open-source and/or freely available.
-
 ## Course materials costs
 
 There are no costs associated with this course. All readings will come from freely available, open resources (open-source textbooks, journal articles, etc.).
+
+Note that we will be using Duke's computational resources in this course. These resources are freely available to you. As long as your computer or tablet can connect to the internet, open a browser window, and has a keyboard, you can perform the necessary computing for this course. All software we use is open-source and/or freely available.
 
 ## Assistance with Zoom or Canvas
 
