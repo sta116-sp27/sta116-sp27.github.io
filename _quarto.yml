@@ -23,26 +23,20 @@ website:
     logo: "images/logo.png"
     align: center
     tools: 
-      - icon: github
-        href: https://github.com/sta116-sp27
-        text: "GitHub organization"
-      - icon: code-square
-        href: https://cmgr.oit.duke.edu/containers 
-        text: "RStudio Containers"
       - icon: chat-dots-fill
         menu: 
           - text: Ed Discussion 
-            href: https://edstem.org/us/courses/101204
+            href: https://edstem.org/us/courses/109708/
           - text: Office hours
-            href: https://canvas.duke.edu/courses/84458
+            href: https://canvas.duke.edu/courses/94946/
       - icon: check-square-fill
         menu:
           - text: Announcements
-            url: https://canvas.duke.edu/courses/84458/announcements
+            url: https://canvas.duke.edu/courses/94946/announcements
           - text: Gradescope
-            url: https://www.gradescope.com/courses/1347048
+            url: https://canvas.duke.edu/courses/94946
           - text: Gradebook 
-            url: https://canvas.duke.edu/courses/84458/gradebook
+            url: https://canvas.duke.edu/courses/94946/gradebook
     style: "docked"
     search: true
     collapse-level: 1
@@ -55,14 +49,10 @@ website:
         text: Support
       - href: index.qmd
         text: Schedule 
-      - section: Computing
-        contents: 
-        - href: computing-access.qmd
-          text: Access
-        - href: computing-troubleshooting.qmd
-          text: Troubleshooting
-        - href: computing-r-resources.qmd
-          text: R resources
+      - href: computing.qmd
+        text: Computing
+      - href: links.qmd
+        text: Useful links
       - section: Homework
         contents:
         - href: hw/hw-01.qmd
@@ -73,9 +63,7 @@ website:
           text: Lab 00
         - href: project.qmd
           text: Project
-      - href: links.qmd
-        text: Useful links
-  
+
 format:
   html:
     theme:

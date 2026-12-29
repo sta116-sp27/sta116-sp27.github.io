@@ -280,5 +280,25 @@
     "crumbs": [
       "Support"
     ]
+  },
+  {
+    "objectID": "computing.html",
+    "href": "computing.html",
+    "title": "Computing",
+    "section": "",
+    "text": "Installation\nWe will use RStudio for computing in STA 116. RStudio is freely available and can be installed on your laptop.\nComplete the following steps to set up the computing for this course:\n\nGo to https://docs.posit.co/ide/user/download.html and click to download the RStudio Desktop installer for your laptop’s operating system (Mac, PC, or Linux). Follow the prompts to install RStudio\nYou will also need to install R. Go to https://cloud.r-project.org/ and download the version of R for your laptop’s operating system.\n\n\n\nResources\n\nPosit Cheatsheets: https://rstudio.github.io/cheatsheets/\nPackage documentation\n\nggplot2: ggplot2.tidyverse.org\ndplyr: dplyr.tidyverse.org\ntidyr: tidyr.tidyverse.org\nforcats: forcats.tidyverse.org\nstringr: stringr.tidyverse.org\nlubridate: lubridate.tidyverse.org\nreadr: readr.tidyverse.org\nreadxl: readxl.tidyverse.org",
+    "crumbs": [
+      "Computing"
+    ]
+  },
+  {
+    "objectID": "links.html",
+    "href": "links.html",
+    "title": "Useful links",
+    "section": "",
+    "text": "Office hours\n🔗 on Canvas\n\n\nClass Discussion Forum\n🔗 on Ed Discussion\n\n\nAnnouncements\n🔗 on Canvas\n\n\nGradescope\n🔗 on Canvas\n\n\nTextbooks\n🔗 Introduction to Modern Statistics (2e)\n🔗 R for Data Science (2e)",
+    "crumbs": [
+      "Useful links"
+    ]
   }
 ]

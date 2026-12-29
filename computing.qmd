@@ -1,0 +1,34 @@
+---
+title: "Computing"
+---
+
+# Installation
+
+We will use RStudio for computing in STA 116. RStudio is freely available and can be installed on your laptop.
+
+Complete the following steps to set up the computing for this course:
+
+1.  Go to <https://docs.posit.co/ide/user/download.html> and click to download the RStudio Desktop installer for your laptop's operating system (Mac, PC, or Linux). Follow the prompts to install RStudio
+2.  You will also need to install R. Go to <https://cloud.r-project.org/> and download the version of R for your laptop's operating system.
+
+# Resources
+
+- Posit Cheatsheets: [rstudio.github.io/cheatsheets](https://rstudio.github.io/cheatsheets)
+
+- Package documentation
+
+  - ggplot2: [ggplot2.tidyverse.org](https://ggplot2.tidyverse.org/)
+
+  - dplyr: [dplyr.tidyverse.org](https://dplyr.tidyverse.org/)
+
+  - tidyr: [tidyr.tidyverse.org](https://tidyr.tidyverse.org/)
+
+  - forcats: [forcats.tidyverse.org](https://forcats.tidyverse.org/)
+
+  - stringr: [stringr.tidyverse.org](https://stringr.tidyverse.org/)
+
+  - lubridate: [lubridate.tidyverse.org](https://lubridate.tidyverse.org/)
+
+  -  readr: [readr.tidyverse.org](https://readr.tidyverse.org/)
+
+  -  readxl: [readxl.tidyverse.org](https://readxl.tidyverse.org/)
