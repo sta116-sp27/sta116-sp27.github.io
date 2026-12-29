@@ -76,7 +76,8 @@ website:
       - href: links.qmd
         text: Useful links
   
-html:
+format:
+  html:
     theme:
       light: [cosmo, theme.scss]
     mainfont: "Open Sans"

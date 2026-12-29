@@ -6,7 +6,9 @@ navbar: false
 
 # Overview
 
-\[UPDATE\]
+In this course, students will be introduced data-informed approaches for examining the social, structural, and institutional factors that shape the experiences and outcomes of individuals who have been incarcerated. Students will learn how data is used to understand patterns of incarceration, as they critically engage with quantitative research and produce statistical analyses from real-world data. Topics in the course include exploratory data analysis, data visualization, statistical inference, and regression modeling using the R computing language. The course also emphasizes data ethics and communicating data-informed results to diverse audiences. No statistics or computing background is necessary.
+
+*This course is part of the ["How Does Social Control Operate in the Modern World?"](https://trinity.duke.edu/constellation-social-control) constellation. There are no prerequisites.*
 
 # Class meetings
 
@@ -20,13 +22,13 @@ navbar: false
 
 **Office hours time and location on Canvas.**
 
-## Teaching assistants \[UPDATE\]
+## Teaching assistants 
 
-|          |               |
-|----------|---------------|
-| **Name** | **Role**      |
-| TA 1     | Lab 01 helper |
-| TA 2     | Lab 02 helper |
+|                 |                      |
+|-----------------|----------------------|
+| **Name**        | **Role**             |
+| Anne Kleinerman | Lab leader           |
+| Dylan Sun       | Lab & lecture helper |
 
 **Office hours times and locations on Canvas.**
 

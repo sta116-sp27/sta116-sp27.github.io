@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sta116-sp27.github.io/index.html</loc>
-    <lastmod>2026-12-29T18:04:59.348Z</lastmod>
+    <lastmod>2026-12-29T19:09:07.742Z</lastmod>
   </url>
   <url>
     <loc>https://sta116-sp27.github.io/computing-troubleshooting.html</loc>
@@ -11,5 +11,13 @@
   <url>
     <loc>https://sta116-sp27.github.io/project.html</loc>
     <lastmod>2026-12-28T19:40:57.725Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sta116-sp27.github.io/syllabus.html</loc>
+    <lastmod>2026-12-29T19:02:51.015Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sta116-sp27.github.io/support.html</loc>
+    <lastmod>2026-12-28T20:32:33.345Z</lastmod>
   </url>
 </urlset>
